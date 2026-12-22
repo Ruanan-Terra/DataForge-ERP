@@ -92,7 +92,7 @@ class MensagemExcecao:
         self.df_stack.loc[self.df_stack["Mensagem de exceção"] == "15", "Msg 15"] = self.df_stack["Prazo"]
         self.df_stack.loc[~self.df_stack["Mensagem de exceção"].isin(["07", "10", "15"]), "Msg 20"] = self.df_stack["Prazo"]
 
-        self.df_stack.drop(columns=["Mensagem de exceção", "Prazo"], axis=1, inplace=True)
+        self.df_stack.drop(columns=["Mensagem de exceção", "Prazo"], inplace=True)
 
         self.df_stack = self.df_stack.groupby(["Nº elemento MRP"], as_index=False).agg({
                                                                     "Dta.reprogramação" : "min",
