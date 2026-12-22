@@ -65,3 +65,19 @@ Muito além de um simples unificador de tabelas, o core analítico do pipeline f
 └── util/
     ├── calendario.py           # Motor de cálculo de calendários em dias úteis
     └── AjustaTipos.py          # Padronizador de tipos primitivos (Data/String/Num)
+```
+
+---
+
+## 6. Como Executar a Demonstração
+
+O modo demo gera dados sintéticos e roda em qualquer sistema operacional, sem SAP.
+
+```bash
+git clone https://github.com/Ruanan-Terra/DataForge-ERP.git
+cd DataForge-ERP
+pip install -r requirements.txt
+python poc_sap_automation.py --mode demo
+```
+
+O relatório final é salvo em `data/BasesFinaisConsulta/`.
