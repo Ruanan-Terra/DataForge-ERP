@@ -1,0 +1,5 @@
+pandas>=1.5.0
+numpy>=1.21.0
+openpyxl>=3.0.0
+pyarrow>=8.0.0
+pywin32>=300; sys_platform == "win32"
