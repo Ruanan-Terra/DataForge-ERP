@@ -947,7 +947,7 @@ class ExceptionMessageProcessor:
         df_stack.loc[df_stack["Mensagem de exceção"] == "15", "Msg 15"] = df_stack["Prazo"]
         df_stack.loc[~df_stack["Mensagem de exceção"].isin(["07", "10", "15"]), "Msg 20"] = df_stack["Prazo"]
         
-        df_stack.drop(columns=["Mensagem de exceção", "Prazo"], axis=1, inplace=True, errors='ignore')
+        df_stack.drop(columns=["Mensagem de exceção", "Prazo"], inplace=True, errors='ignore')
         
         df_final = df_stack.groupby("Nº elemento MRP", as_index=False).agg({
             "Dta.reprogramação": "min",
